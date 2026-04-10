@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --background: #F9F5F2; /* Cream White */
+    --foreground: #1A1A1A; /* Matte Black */
+    --espresso: #2A1A12;
+    --cream: #F9F5F2;
+    --beige: #EAE0D5;
+    --gold: #C5A059;
+    --matte-black: #1A1A1A;
+    
+    --card: #ffffff;
+    --card-foreground: #1A1A1A;
+    --popover: #ffffff;
+    --popover-foreground: #1A1A1A;
+    --primary: #2A1A12; /* Espresso */
+    --primary-foreground: #F9F5F2;
+    --secondary: #EAE0D5; /* Beige */
+    --secondary-foreground: #2A1A12;
+    --muted: #EAE0D5;
+    --muted-foreground: #6B5E53;
+    --accent: #C5A059; /* Gold */
+    --accent-foreground: #ffffff;
+    --destructive: #7f1d1d;
+    --destructive-foreground: #f8fafc;
+    --border: #EAE0D5;
+    --input: #EAE0D5;
+    --ring: #2A1A12;
+  }
+
+  .dark {
+    --background: #1A1A12;
+    --foreground: #F9F5F2;
+    --primary: #F9F5F2;
+    --primary-foreground: #2A1A12;
+    --secondary: #2A1A12;
+    --secondary-foreground: #F9F5F2;
+  }
+}
+
+@theme {
+  --color-espresso: var(--espresso);
+  --color-cream: var(--cream);
+  --color-beige: var(--beige);
+  --color-gold: var(--gold);
+  --color-matte-black: var(--matte-black);
+  
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Outfit", sans-serif;
+  
+  --animate-swirl: swirl 10s linear infinite;
+  
+  @keyframes swirl {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1 {
+  font-family: var(--font-serif);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--espresso);
+  border-radius: 10px;
+}
