@@ -19,7 +19,7 @@ export default function Navbar() {
     ["rgba(249, 245, 242, 0)", "rgba(249, 245, 242, 0.8)"]
   );
 
-  const backdropBlur = useTransform(
+  const backdropFilter = useTransform(
     scrollY,
     [0, 50],
     ["blur(0px)", "blur(12px)"]
@@ -33,7 +33,7 @@ export default function Navbar() {
 
   return (
     <motion.nav
-      style={{ backgroundColor, backdropBlur }}
+      style={{ backgroundColor, backdropFilter, WebkitBackdropFilter: backdropFilter }}
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled ? 'py-4 border-b border-beige/20' : 'py-8'
       }`}
